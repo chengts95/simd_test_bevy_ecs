@@ -1,0 +1,12 @@
+[package]
+name = "simd_test_bevy_ecs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bevy_ecs = "0.17.2"
+bevy_app = "0.17.2"
+bevy_tasks = { version = "0.17.2" ,features=["multi_threaded"]}
+
+fork_union = "2.3.0"
+core_affinity = "0.8"
